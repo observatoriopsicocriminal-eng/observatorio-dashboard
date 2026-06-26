@@ -1,13 +1,113 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <title>Observatorio Psicocriminal</title>
-    <link rel="stylesheet" href="style.css">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Observatorio Psicocriminal Zacatecas</title>
+
+<link rel="stylesheet" href="style.css">
+
 </head>
+
 <body>
 
-<h1>Observatorio Psicocriminal</h1>
+<header>
+
+    <div class="logo">
+        OBSERVATORIO<br>
+        PSICOCRIMINAL
+    </div>
+
+    <div class="titulo">
+        <h1>Semáforo e Inteligencia Territorial</h1>
+        <p>Estado de Zacatecas</p>
+    </div>
+
+    <div class="actualizacion">
+        Última actualización
+        <span id="fechaActualizacion">--</span>
+    </div>
+
+</header>
+
+
+<main>
+
+<section class="kpis">
+
+<div class="card">
+<h3>Eventos</h3>
+<h2 id="totalEventos">0</h2>
+</div>
+
+<div class="card">
+<h3>Municipios</h3>
+<h2 id="municipios">0</h2>
+</div>
+
+<div class="card">
+<h3>IIPS</h3>
+<h2 id="iips">0</h2>
+</div>
+
+<div class="card">
+<h3>Nivel</h3>
+<h2 id="nivel">-</h2>
+</div>
+
+<div class="card">
+<h3>Municipio crítico</h3>
+<h2 id="municipioCritico">-</h2>
+</div>
+
+<div class="card">
+<h3>Variación</h3>
+<h2 id="variacion">0%</h2>
+</div>
+
+</section>
+
+
+<section class="mapa">
+
+<h2>Mapa Psicocriminal</h2>
+
+<div id="mapa">
+
+Aquí aparecerá el mapa.
+
+</div>
+
+</section>
+
+<section class="graficas">
+
+<div class="grafica">
+
+<h2>Incidencia por categoría</h2>
+
+<canvas id="graficaCategorias"></canvas>
+
+</div>
+
+<div class="grafica">
+
+<h2>Evolución mensual</h2>
+
+<canvas id="graficaMensual"></canvas>
+
+</div>
+</section>
+
+</main>
+
+<footer>
+
+Observatorio Psicocriminal del Estado de Zacatecas
+
+</footer>
 
 <script src="app.js"></script>
 
